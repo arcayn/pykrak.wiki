@@ -35,3 +35,7 @@ PyKrak is a python package which implements a number of classical ciphers (as re
 * _Trifid (coming soon)_
 * _Foursquare (coming soon)_
 * _Columnar transposition (coming soon)_
+* _Engima (coming soon)_
+* _M-209 (coming soon)_
+
+
